@@ -1,1 +1,0 @@
-![](https://github.com/oxxxiss/noavatar/blob/master/noimage.png)
