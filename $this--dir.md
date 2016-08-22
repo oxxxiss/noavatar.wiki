@@ -2,9 +2,9 @@
 
 > Пример
 
-`   $noimage = new no_image();
-  + --------------------------------------------------- +
-  | <b>$noimage->dir = "/templates/ваш шаблон/dleimages/";</b> |
-  + --------------------------------------------------- +
-    $noimage->status = true;            
-    $noimage = $noimage->run_noimage();`
+     $noimage = new no_image();
+   + --------------------------------------------------- +
+   | <b>$noimage->dir = "/templates/ваш шаблон/dleimages/";</b> |
+   + --------------------------------------------------- +
+     $noimage->status = true;            
+     $noimage = $noimage->run_noimage();
